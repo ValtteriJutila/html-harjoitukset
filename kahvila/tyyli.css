@@ -122,3 +122,16 @@ label {
 .nappi:hover {
     background-color: #1a4121;
 }
+
+.linkki {
+    color: #2C5530;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.linkki:hover {
+    color: #1a4121;
+    text-decoration: underline;
+}
